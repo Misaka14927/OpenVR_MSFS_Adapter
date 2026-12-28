@@ -2,7 +2,11 @@
 
 把 **SteamVR / Pico Connect 的 Pico 4 手柄**映射到 **Microsoft Flight Simulator 2024** 的飞行控制适配器。它通过 OpenVR 读取手柄位姿，通过 SimConnect 驱动 MSFS，适合只用 VR 手柄、没有实体驾驶盘/油门台的玩家。
 
-当前重点适配 **Asobo Boeing 737 MAX 8**，同时提供模仿 VAU320 的 **空客 Sidestick 模式**。
+当前重点适配 **Asobo Boeing 737 MAX 8**，同时提供参考 [VAU320](https://github.com/vrcau/VAU320) 的 **空客 Sidestick 模式**。
+
+> **VAU320 是什么？** VAU320 是 **VRChat 中的一个 A320neo 客机机模**（VRChat 航空模拟项目）。玩家可以在 VRChat 中进入 A320neo 驾驶舱，像操作真实客机一样使用 VR 手柄控制 Sidestick、油门和反推。本项目的“空客模式”参考了 VAU320 在 VRChat 中的 VR 手柄操作逻辑（左手 Grip 旋转控制 Sidestick 的 Roll/Pitch、手掌横移控制 Rudder，右手控制油门与反推）。
+>
+> VAU320 项目地址：<https://github.com/vrcau/VAU320>
 
 > 本工具是面向模拟飞行的辅助映射器，不适用于真实飞行。请避免在在线联机中造成误操作；使用风险自担。
 
@@ -58,7 +62,7 @@
 
 注意：若选择某个摇杆轴，MSFS 原生输入配置中不要再把同一轴绑定到 Rudder，否则会双重输入。例如当前已修改的 MSFS Meta Quest 默认配置中左摇杆 X 原本是 Rudder；选 `left_stick_x` 时可不改它（两个输入同向叠加一般可接受），但选其他轴时建议取消原生左摇杆 X 的 Rudder 映射。
 
-### 空客模式（`airbus`，模仿 VAU320）
+### 空客模式（`airbus`，参考 [VAU320](https://github.com/vrcau/VAU320)）
 
 使用 **左手** 模拟 Airbus Sidestick，右手负责油门：
 
