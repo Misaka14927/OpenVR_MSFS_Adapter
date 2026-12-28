@@ -17,6 +17,8 @@
 | 许可 | `LICENSE`、`THIRD_PARTY_NOTICES.md`、`licenses\` |
 | 构建脚本 | `build.ps1`、`requirements.txt` |
 
+> GitHub 仓库只包含源码、文档与测试；`dist/`（含已构建 exe）、`config.json` 和日志按 `.gitignore` 不随仓库提交。克隆后请在仓库根目录运行 `build.ps1` 生成可执行文件，或使用本地发布包。
+
 已测试环境：Windows 11、Pico 4 + Pico Connect + SteamVR、MSFS 2024 `1.9.37.0`（SU7.4）、默认 737 MAX 8。尚未验证其他头显、其他 Pico 驱动版本及其他机模。
 
 ## 快速开始
