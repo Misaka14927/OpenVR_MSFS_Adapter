@@ -1,0 +1,6 @@
+# Runtime dependencies (Python 3.9+)
+openvr==2.18.401
+SimConnect==0.4.26
+
+# Build dependency
+pyinstaller==6.22.3
